@@ -1,6 +1,6 @@
 {
   "name": "dsh-jianguo-webdav",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "WebDAV sync for DeepSeek Harness - sync settings, sessions, attachments, profiles to JiaGuoYun (坚果云).",
   "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "webdav", "sync", "jianguoyun", "坚果云"],
   "license": "MIT",
