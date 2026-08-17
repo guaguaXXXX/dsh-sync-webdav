@@ -1,0 +1,4 @@
+# dsh-sync-webdav bundle patch
+- insert:
+    - id: dsh-sync-webdav
+      name: 'dsh-sync-webdav'
