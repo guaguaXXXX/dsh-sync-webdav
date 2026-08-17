@@ -1,14 +1,14 @@
 {
-  "name": "dsh-sync-webdav",
+  "name": "dsh-jianguo-webdav",
   "version": "0.1.0",
-  "description": "WebDAV sync for DeepSeek Harness settings, sessions, attachments, and configuration.",
+  "description": "WebDAV sync for DeepSeek Harness - sync settings, sessions, attachments, profiles to JiaGuoYun (坚果云).",
   "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "webdav", "sync", "jianguoyun"],
   "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22" },
   "main": "lib/host/index.js",
   "types": "lib/host/index.d.ts",
-  "bin": { "dsh-sync-webdav": "lib/cli/dsh-sync-webdav.js" },
+  "bin": { "dsh-jianguo-webdav": "lib/cli/dsh-sync-webdav.js" },
   "exports": {
     ".": { "types": "./lib/host/index.d.ts", "default": "./lib/host/index.js" },
     "./client": { "types": "./lib/client/index.d.ts", "default": "./lib/client.js" },
