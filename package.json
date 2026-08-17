@@ -1,6 +1,6 @@
 {
   "name": "dsh-jianguo-webdav",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "WebDAV sync for DeepSeek Harness - sync settings, sessions, attachments, profiles to JiaGuoYun (坚果云).",
   "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "webdav", "sync", "jianguoyun", "坚果云"],
   "license": "MIT",
@@ -18,22 +18,10 @@
   "bin": { "dsh-jianguo-webdav": "lib/cli/dsh-sync-webdav.js" },
   "exports": {
     ".": { "default": "./lib/host/index.js" },
-    "./client": { "default": "./lib/client.js" },
     "./package.json": "./package.json"
   },
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
-    "client": {
-      "platform": "web",
-      "inject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-commands",
-        "@deepseek-ai/dsh-client-ui-input-trigger"
-      ]
-    }
+    "bundle": { "patch": "./cordis.patch.yml" }
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "^3.18.1-rc.1",
